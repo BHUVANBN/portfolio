@@ -300,7 +300,7 @@ export default function BentoProfile() {
               { title: "1st Place - Web Designing Competition 2K25", desc: "BGSIT (Adichunchanagiri University). Innovative Tourism App for Mysuru using Next.js." },
               { title: "Certified Chief Information Officer (CCIO)", desc: "ISAC India | NPTEL: Cyber Security & Privacy - Elite Certificate." },
               { title: "Qualified GATE 2026", desc: "Data Science & AI focus. Advanced mathematical and algorithmic foundations." },
-              { title: "Academic Excellence", desc: "9.14 CGPA in Information Science & Engineering — Class of 2026." },
+              { title: "Academic Excellence", desc: "9.22 CGPA in Information Science & Engineering — Class of 2026." },
             ].map(item => (
               <div key={item.title} className="group border-l border-white/5 pl-8 hover:border-white/20 transition-all">
                 <h3 className="font-normal text-xl mb-1 tracking-tight text-white/90">{item.title}</h3>

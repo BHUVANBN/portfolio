@@ -21,7 +21,7 @@ export default function Navbar() {
           </Link>
           
           <div className="flex items-center gap-6 text-[11px] uppercase font-bold tracking-[0.25em] text-white/30 whitespace-nowrap">
-            <Link href="https://drive.google.com/file/d/16tDfm_BRRZretvYY02a_m2x6siTowPh1/view?usp=sharing">Resume</Link>
+            <Link href="https://drive.google.com/file/d/16tDfm_BRRZretvYY02a_m2x6siTowPh1/view?usp=sharing" target="_blank" className="hover:text-white transition-colors">Resume</Link>
             <Link href="https://github.com/BHUVANBN" target="_blank" className="hover:text-white transition-colors">Forge</Link>
             <Link href="https://linkedin.com/in/bhuvanbn" target="_blank" className="hover:text-white transition-colors">Career</Link>
             <button

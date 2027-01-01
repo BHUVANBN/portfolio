@@ -43,7 +43,7 @@ const mainProjects = [
     title: "Parkinson's Severity Detection using EMG & AI",
     tag: "Healthcare / Machine Learning",
     desc: "Peer-reviewed research implementation for real-time Parkinson's classification via optimized neural architectures.",
-    href: "https://github.com/BHUVANBN/Parkinsons-Detection",
+    href: "https://github.com/BHUVANBN/neuroPulse",
     icon: <Cpu className="w-4 h-4" />,
     images: [
       "/projects/1761667732698.jpeg",
